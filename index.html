@@ -3,50 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prodigy - Landing Page</title>
+    <title>Stopwatch Application</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation Bar -->
-    <nav id="navbar">
-        <div class="logo">PRODIGY</div>
+    <div class="container">
+        <h1>STOPWATCH</h1>
 
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+        <div class="display" id="display">
+            00:00:00.00
+        </div>
 
-        <button class="menu-btn" id="menuBtn">☰</button>
-    </nav>
+        <div class="buttons">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+            <button id="lapBtn">Lap</button>
+        </div>
 
-    <!-- Home Section -->
-    <section id="home" class="section home">
-        <h1>Welcome to My Website</h1>
-        <p>Responsive Landing Page - Prodigy Infotech Internship</p>
-        <a href="#about" class="btn">Explore More</a>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section about">
-        <h1>About Us</h1>
-        <p>This website demonstrates an interactive navigation menu
-        using HTML, CSS and JavaScript.</p>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="section services">
-        <h1>Our Services</h1>
-        <p>Web Development | UI Design | Responsive Websites</p>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-        <h1>Contact Us</h1>
-        <p>Thank you for visiting my landing page!</p>
-    </section>
+        <h2>Lap Times</h2>
+        <ul id="laps"></ul>
+    </div>
 
     <script src="script.js"></script>
 </body>
